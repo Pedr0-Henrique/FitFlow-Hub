@@ -188,24 +188,8 @@ Formulário de inscrição para novos membros
 ### 6. **Footer**
 Rodapé com informações complementares
 
-## 🔐 Segurança
 
-- TypeScript garante segurança de tipos
-- ESLint previne padrões de código inseguros
-- Componentes reutilizáveis reduzem bugs
-- Testes automatizados validam funcionalidades
 
-## 🤝 Contribuindo
 
-Contribuições são bem-vindas! Para contribuir:
-
-1. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
-2. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
-3. Push para a branch (`git push origin feature/AmazingFeature`)
-4. Abra um Pull Request
-
-## 📄 Licença
-
-Este projeto está sob licença MIT.
 
 
